@@ -1,0 +1,37 @@
+[package]
+name = "lm-blaze"
+version = "0.1.0"
+edition = "2021"
+description = "Task-calibrated AdaLoRA training engine with C++ and CUDA kernels"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+cuda = []
+native-cpu = []
+llama = ["dep:matrixmultiply", "dep:half", "dep:clap"]
+openblas = ["llama"]
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+safetensors = "0.6"
+bytemuck = "1"
+tempfile = "3"
+matrixmultiply = { version = "0.3", optional = true }
+half = { version = "2", optional = true }
+clap = { version = "4", features = ["derive"], optional = true }
+
+[build-dependencies]
+cc = "1"
+
+[profile.release]
+lto = "thin"
+
+[[bin]]
+name = "blaze-llama"
+path = "src/bin/blaze-llama/main.rs"
+required-features = ["llama"]

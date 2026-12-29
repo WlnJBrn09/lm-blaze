@@ -1,0 +1,8 @@
+{"domain":"cpp","prompt":"// C++\n// Return the square of x.\nint square(int x) {","completion":" return x * x; }"}
+{"domain":"C++","prompt":"// Return true for even inputs.\nbool even(int x) {","completion":" return x % 2 == 0; }"}
+{"domain":"cpp","prompt":"// C++\n// Read-only reference parameter\nvoid log(","completion":"const std::string& message);"}
+{"domain":"cpp","prompt":"// Make a vector of integers\nstd::","completion":"vector<int> numbers;"}
+{"domain":"reference","prompt":"The largest planet in our solar system is","completion":" Jupiter."}
+{"domain":"reference","prompt":"To make tea, first","completion":" bring the water to a boil."}
+{"domain":"browser","prompt":"I need to visit the next page. Action:","completion":" click the Next button."}
+{"domain":"reference","prompt":"The sun rises in the","completion":" east and sets in the west."}

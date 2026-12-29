@@ -1,0 +1,13 @@
+{
+  "task": "This RL task is related to Computer Use, focus on browser use tasks.",
+  "objective": "rl",
+  "max_sites": 8,
+  "initial_rank": 8,
+  "budget": 24,
+  "alpha": 8,
+  "steps": 30,
+  "warmup": 6,
+  "interval": 2,
+  "final_steps": 6,
+  "lr": 0.008
+}

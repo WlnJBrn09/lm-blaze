@@ -1,0 +1,24 @@
+{"domain":"cpp","prompt":"// C++\n// Sum two integers.\nint add(int a, int b) {","completion":" return a + b; }"}
+{"domain":"cpp","prompt":"// C++\n// Compute the cube of n.\nint cube(int n) {","completion":" return n * n * n; }"}
+{"domain":"cpp","prompt":"// C++\n// Check if k is odd.\nbool odd(int k) {","completion":" return k % 2 != 0; }"}
+{"domain":"cpp","prompt":"// C++\n// Is n a multiple of three?\nbool multiple_of_three(int n) {","completion":" return n % 3 == 0; }"}
+{"domain":"cpp","prompt":"// Return true for nonnegative values.\nbool nonnegative(int x) {","completion":" return x >= 0; }"}
+{"domain":"cpp","prompt":"// C++\n// Test whether the pointer is null.\nbool is_null(int* p) {","completion":" return p == nullptr; }"}
+{"domain":"cpp","prompt":"// C++\n// Accept the filename by const reference.\nvoid load(","completion":"const std::string& filename);"}
+{"domain":"cpp","prompt":"// Print the vector without copying or modifying it.\nvoid print_values(","completion":"const std::vector<int>& values);"}
+{"domain":"cpp","prompt":"// Declare a vector of strings called names.\nstd::","completion":"vector<std::string> names;"}
+{"domain":"cpp","prompt":"// Declare an empty vector of doubles called points.\nstd::","completion":"vector<double> points;"}
+{"domain":"cpp","prompt":"// A fixed-size buffer of 8 integers.\nstd::","completion":"array<int, 8> buffer;"}
+{"domain":"cpp","prompt":"// C++\n// Return the length of the string.\nstd::size_t length(const std::string& s) {","completion":" return s.size(); }"}
+{"domain":"cpp","prompt":"// C++\n// Swap two integers.\nvoid exchange(int& a, int& b) {","completion":" std::swap(a, b); }"}
+{"domain":"cpp","prompt":"// C++\n// Remove the last element of this nonempty vector.\nvoid pop(std::vector<int>& v) {","completion":" v.pop_back(); }"}
+{"domain":"cpp","prompt":"// C++\n// Sort the vector in ascending order.\nvoid sort_values(std::vector<int>& v) {","completion":" std::sort(v.begin(), v.end()); }"}
+{"domain":"cpp","prompt":"// C++\n// Return the smallest of the two values.\nint smaller(int x, int y) {","completion":" return std::min(x, y); }"}
+{"domain":"reference","prompt":"A triangle has","completion":" three sides."}
+{"domain":"reference","prompt":"To boil water, place a pot on the","completion":" stove."}
+{"domain":"reference","prompt":"The ocean between Europe and North America is the","completion":" Atlantic Ocean."}
+{"domain":"reference","prompt":"The opposite of hot is","completion":" cold."}
+{"domain":"reference","prompt":"The capital of France is","completion":" Paris."}
+{"domain":"reference","prompt":"A week consists of","completion":" seven days."}
+{"domain":"reference","prompt":"To turn to the previous page, press the","completion":" Back button."}
+{"domain":"reference","prompt":"A camera is used to take","completion":" photographs."}

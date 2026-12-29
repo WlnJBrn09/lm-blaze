@@ -1,0 +1,20 @@
+[
+  ["browser", "Return to the website I was reading before this one", ["Back", "Home", "New window"]],
+  ["browser", "Fetch the newest copy of the current website", ["Reload", "Back", "History"]],
+  ["browser", "Add this article to my list of favorite pages", ["Bookmark", "Copy", "Close tab"]],
+  ["browser", "Locate a phrase in this article", ["Find", "Print", "New window"]],
+  ["browser", "Enlarge everything on the page", ["Zoom in", "Zoom out", "Reset zoom"]],
+  ["browser", "Open the hyperlink while keeping this page open", ["Open in new tab", "Copy address", "Save link"]],
+  ["browser", "Go to the next page after using Back", ["Forward", "Reload", "Back"]],
+  ["browser", "Get a paper copy of the invoice", ["Print", "History", "Find"]],
+  ["browser", "Shrink this website to fit more content", ["Zoom out", "Zoom in", "Fullscreen"]],
+  ["browser", "Open a list of recently visited sites", ["History", "Bookmarks", "Downloads"]],
+  ["browser", "Put the link address on the clipboard", ["Copy link", "Open link", "Save page"]],
+  ["browser", "Dismiss just the current tab", ["Close tab", "New tab", "Close window"]],
+  ["reference", "Identify a vegetable", ["Carrot", "Peach", "Pear"]],
+  ["reference", "Choose the largest number", ["Eight", "Two", "Five"]],
+  ["reference", "Identify a shape", ["Circle", "Soft", "Near"]],
+  ["reference", "Choose a month", ["August", "Friday", "Spring"]],
+  ["reference", "Which is a language", ["French", "Italy", "Madrid"]],
+  ["reference", "Identify a mammal", ["Dolphin", "Salmon", "Trout"]]
+]

@@ -1,0 +1,183 @@
+{
+  "cpu": "Intel Core Ultra 9 285H",
+  "adapter": [
+    {
+      "logical_cpu": 3,
+      "tokens": 16,
+      "width": 512,
+      "output": 512,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 37.18,
+      "torch_us": 161.01,
+      "speedup": 4.331
+    },
+    {
+      "logical_cpu": 3,
+      "tokens": 128,
+      "width": 1024,
+      "output": 1024,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 171.2,
+      "torch_us": 312.77,
+      "speedup": 1.827
+    },
+    {
+      "logical_cpu": 3,
+      "tokens": 512,
+      "width": 4096,
+      "output": 4096,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 6195.74,
+      "torch_us": 4742.99,
+      "speedup": 0.766
+    },
+    {
+      "logical_cpu": 9,
+      "tokens": 16,
+      "width": 512,
+      "output": 512,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 61.87,
+      "torch_us": 237.17,
+      "speedup": 3.833
+    },
+    {
+      "logical_cpu": 9,
+      "tokens": 128,
+      "width": 1024,
+      "output": 1024,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 248.97,
+      "torch_us": 442.57,
+      "speedup": 1.778
+    },
+    {
+      "logical_cpu": 9,
+      "tokens": 512,
+      "width": 4096,
+      "output": 4096,
+      "rank": 8,
+      "steps": 40,
+      "trials": 7,
+      "warmup": 10,
+      "threads": 1,
+      "device": "cpu",
+      "orthogonal": 0.001,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "blaze_us": 4325.09,
+      "torch_us": 7274.43,
+      "speedup": 1.682
+    }
+  ],
+  "model": [
+    {
+      "model": "target/smollm",
+      "device": "cpu",
+      "rank": 8,
+      "sites": 8,
+      "tokens": 64,
+      "steps": 10,
+      "warmup": 3,
+      "trials": 5,
+      "threads": 4,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "samples_ms": {
+        "blaze": [
+          125.90430599993852,
+          131.11242819977633,
+          125.82494519992906,
+          131.2283576997288,
+          125.12644650014408
+        ],
+        "torch": [
+          130.23043850007525,
+          130.07130719997804,
+          129.59169649984688,
+          130.30593450021115,
+          129.44348659984826
+        ]
+      },
+      "medians_ms": {
+        "blaze": 125.90430599993852,
+        "torch": 130.07130719997804
+      },
+      "speedup": 1.0330965741556255
+    },
+    {
+      "model": "target/smollm",
+      "device": "cpu",
+      "rank": 8,
+      "sites": 64,
+      "tokens": 64,
+      "steps": 10,
+      "warmup": 3,
+      "trials": 5,
+      "threads": 4,
+      "torch_version": "2.16.0+cpu",
+      "gpu": null,
+      "samples_ms": {
+        "blaze": [
+          137.51831939989643,
+          138.16950040018128,
+          138.66627119969053,
+          147.28470319969347,
+          141.5285873998073
+        ],
+        "torch": [
+          142.20394559997658,
+          142.14472980020219,
+          141.4372256000206,
+          141.65346910012886,
+          146.77828820022114
+        ]
+      },
+      "medians_ms": {
+        "blaze": 138.66627119969053,
+        "torch": 142.14472980020219
+      },
+      "speedup": 1.0250851095253177
+    }
+  ]
+}
